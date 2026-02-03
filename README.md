@@ -16,7 +16,6 @@ A **TypeScript** React Native date and time picker for iOS, Android, and Windows
 - [Theme-responsive](#theme-responsive)
 - [Platform behavior](#platform-behavior)
 - [TypeScript](#typescript)
-- [Publishing to npm](#publishing-to-npm)
 - [Support the project](#support-the-project)
 - [Changelog](#changelog)
 - [License](#license)
@@ -410,43 +409,6 @@ import type {
   ThemeVariant,
 } from '@expo-react-native/datetimepicker';
 ```
-
----
-
-## Publishing to npm
-
-1. **Verify before publish:**  
-   ```bash
-   npm run typecheck     # TypeScript check
-   npm run format:check  # Prettier check (or npm run format to fix)
-   ```
-
-2. **Login and publish:**  
-   ```bash
-   npm login
-   npm publish --access public
-   ```  
-   If you use npm 2FA, append your one-time password:  
-   `npm publish --access public --otp=123456` (replace `123456` with the current code from your authenticator).  
-   Ensure the `expo-react-native` org exists on npm and you have publish rights.
-
-3. **Push to GitHub** (if not already):  
-   ```bash
-   git init
-   git add .
-   git commit -m "chore: initial commit @expo-react-native/datetimepicker"
-   git remote add origin https://github.com/Any-Techie/expo-react-native-datetimepicker.git
-   git branch -M main
-   git push -u origin main
-   ```  
-   Re-authenticate if needed: `gh auth login -h github.com`.  
-   Repo URL: `https://github.com/Any-Techie/expo-react-native-datetimepicker.git`
-
-4. **Tag a release** so the npm version and GitHub releases stay in sync:  
-   ```bash
-   git tag v1.0.0
-   git push origin v1.0.0
-   ```
 
 ---
 

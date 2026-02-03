@@ -7,10 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Fixed
+- (No unreleased changes.)
 
-- Removed duplicate `picker.ios.ts` (JSX lives in `picker.ios.tsx` only) so TypeScript and Metro resolve correctly.
-- Applied Prettier to all `src` files; `npm run format:check` and `npm run typecheck` pass.
+---
+
+## [1.0.1] - 2025-02-03
+
+### Changed
+
+- **README:** Removed "Publishing to npm" section (verify/login/publish/tag steps) per maintainer preference.
+- **GitHub:** All repository URLs now point to [Any-Techie/expo-react-native-datetimepicker](https://github.com/Any-Techie/expo-react-native-datetimepicker).
 
 ---
 
@@ -51,5 +57,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Unreleased**: Add new changes here as you work.
 - **New version**: Under `[Unreleased]`, add a new `## [x.y.z] - YYYY-MM-DD` section; move relevant items from Unreleased into it under `Added`, `Changed`, `Fixed`, `Removed`, `Security` as appropriate; then clear or leave Unreleased for next work.
 
-[Unreleased]: https://github.com/Any-Techie/expo-react-native-datetimepicker/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Any-Techie/expo-react-native-datetimepicker/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/Any-Techie/expo-react-native-datetimepicker/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Any-Techie/expo-react-native-datetimepicker/releases/tag/v1.0.0
