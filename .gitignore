@@ -3,3 +3,7 @@ dist/
 *.log
 .DS_Store
 *.tgz
+android/build
+android/.gradle
+ios/Pods
+ios/build
