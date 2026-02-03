@@ -1,0 +1,10 @@
+node_modules
+dist
+lib
+*.lock
+package-lock.json
+yarn.lock
+bun.lockb
+ios/Pods
+android/build
+android/.gradle

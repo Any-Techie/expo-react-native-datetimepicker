@@ -1,0 +1,91 @@
+{
+  "name": "@expo-react-native/datetimepicker",
+  "version": "1.0.0",
+  "description": "DateTimePicker component for React Native (TypeScript)",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "ios",
+    "android",
+    "docs",
+    "RNDateTimePicker.podspec",
+    "README.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "!**/__tests__",
+    "!**/__fixtures__",
+    "!**/__mocks__"
+  ],
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx}\""
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Any-Techie/expo-react-native-datetimepicker.git"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "datepicker",
+    "timepicker",
+    "datetime",
+    "datetimepicker"
+  ],
+  "author": "expo-react-native",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Any-Techie/expo-react-native-datetimepicker/issues"
+  },
+  "homepage": "https://github.com/Any-Techie/expo-react-native-datetimepicker#readme",
+  "funding": {
+    "type": "buymeacoffee",
+    "url": "https://buymeacoffee.com/anytechie"
+  },
+  "devDependencies": {
+    "@types/react": "*",
+    "@types/react-native": "*",
+    "prettier": "^3.2.0",
+    "react": "*",
+    "react-native": "*",
+    "typescript": "~5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "invariant": "^2.2.4"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "peerDependenciesMeta": {
+    "expo": {
+      "optional": true
+    },
+    "react-native-windows": {
+      "optional": true
+    }
+  },
+  "codegenConfig": {
+    "name": "RNDateTimePickerCGen",
+    "type": "all",
+    "jsSrcsDir": "src/specs",
+    "android": {
+      "javaPackageName": "com.reactcommunity.rndatetimepicker"
+    },
+    "ios": {
+      "componentProvider": {
+        "RNDateTimePicker": "RNDateTimePickerComponentView"
+      }
+    }
+  }
+}
